@@ -1,1 +1,1 @@
-Beauty Dialer
+一个android拨号盘和通话界面程序。
